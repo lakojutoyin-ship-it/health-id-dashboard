@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   // ✅ Ignore ESLint errors during build
-  eslint: { ignoreDuringBuilds: true },
+  
 
   // If you also get TypeScript errors, you can uncomment this:
   // typescript: { ignoreBuildErrors: true },
